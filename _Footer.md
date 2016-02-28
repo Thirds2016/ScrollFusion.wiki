@@ -1,4 +1,4 @@
 ***
-<p align="center">Scroll Fusion Wiki</p>
-<p align="center">By Thirds, 2016</p>
-<p align="center">(Scroll Fusion Website)[http://scrollfusion.co.uk]</p>
+<p align="center">Scroll Fusion Wiki<br>
+By Thirds, 2016<br>
+<a href="http://scrollfusion.co.uk">Scroll Fusion Website</a></p>
