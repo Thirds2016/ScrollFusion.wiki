@@ -1,1 +1,1 @@
-* [Elements](../Elements)
+* [Elements](/Elements)
