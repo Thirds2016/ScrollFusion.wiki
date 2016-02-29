@@ -1,1 +1,2 @@
-* [Elements](/Thirds2016/ScrollFusion/wiki/Elements)
+* [[Elements|Elements]]
+* [[Spells|Spells]]
