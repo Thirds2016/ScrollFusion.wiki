@@ -1,1 +1,1 @@
-* [Elements](/Elements)
+* [Elements](/Thirds2016/ScrollFusion/wiki/Elements)
